@@ -1,16 +1,50 @@
 [
   {
+    "id": "INC-4464",
+    "title": "API Gateway fault injection active {mode=\"gateway_outage\"}. Matching operational SOP.",
+    "description": "Automated detection from real Prometheus metrics: API Gateway fault injection active {mode=\"gateway_outage\"}. Matching operational SOP.",
+    "service": "gateway-service",
+    "severity": "CRITICAL",
+    "status": "RESOLVED",
+    "trigger": "MANUAL",
+    "createdAt": "2026-12-06T17:29:21.732Z",
+    "resolvedAt": "2026-12-06T17:29:27.486Z",
+    "resolutionDurationSeconds": 6,
+    "resolutionNotes": "Fault injections cleared and cluster telemetry verified healthy by Prometheus.",
+    "notes": [],
+    "analysis": null,
+    "anomalies": [
+      {
+        "service": "gateway-service",
+        "metric": "gateway_failure_mode",
+        "value": 1,
+        "threshold": 0,
+        "severity": "CRITICAL",
+        "description": "API Gateway fault injection active {mode=\"gateway_outage\"}. Matching operational SOP."
+      },
+      {
+        "service": "gateway-service",
+        "metric": "gateway_checkout_errors_total",
+        "value": 21,
+        "threshold": 0,
+        "severity": "HIGH",
+        "description": "Gateway customer checkout errors: 21 5xx errors propagated."
+      }
+    ],
+    "remediationAudit": null
+  },
+  {
     "id": "INC-8181",
     "title": "API Gateway 502 Outage in gateway-service",
     "description": "Automated detection from real Prometheus metrics: API Gateway fault injection active {instance=\"gateway-service:4000\", mode=\"gateway_outage\"}. Matching operational SOP.",
     "service": "gateway-service",
-    "severity": "CRITICAL", 
-    "status": "OPEN",
+    "severity": "CRITICAL",
+    "status": "RESOLVED",
     "trigger": "MANUAL",
     "createdAt": "2026-09-26T07:45:29.949Z",
-    "resolvedAt": null,
-    "resolutionDurationSeconds": null,
-    "resolutionNotes": "",
+    "resolvedAt": "2026-12-06T17:24:56.748Z",
+    "resolutionDurationSeconds": 6169167,
+    "resolutionNotes": "Fault injections cleared and cluster telemetry verified healthy by Prometheus.",
     "notes": [],
     "analysis": null,
     "anomalies": [
